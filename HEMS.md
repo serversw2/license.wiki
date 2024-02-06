@@ -1,0 +1,45 @@
+| opensource               | version | license                        | URL                                                          |
+|--------------------------|---------|--------------------------------|--------------------------------------------------------------|
+| async                    | 1.5.2   | MIT                            | https://github.com/caolan/async#readme                       |
+| bcrypt                   | 3.0.0   | MIT                            | https://github.com/kelektiv/node.bcrypt.js#readme            |
+| bluebird                 | 3.4.6   | MIT                            | https://github.com/petkaantonov/bluebird                     |
+| body-parser              | 1.18.3  | MIT                            | https://github.com/expressjs/body-parser#readme              |
+| compression              | 1.7.3   | MIT                            | https://github.com/expressjs/compression#readme              |
+| cookie-parser            | 1.4.3   | MIT                            | https://github.com/expressjs/cookie-parser#readme            |
+| cookie-signature         | 1.0.6   | MIT                            | https://github.com/visionmedia/node-cookie-signature#readme  |
+| cron                     | 1.1.0   | MIT                            | https://github.com/ncb000gt/node-cron#readme                 |
+| csv                      | 1.1.0   | BSD-3-Clause                   | http://www.adaltas.com/projects/node-csv/                    |
+| daemonize2               | 0.4.2   | MIT                            | https://github.com/niegowski/node-daemonize2/                |
+| dateformat               | 1.2.3   | MIT                            | https://github.com/felixge/node-dateformat                   |
+| diskspace                | 1.0.3   | Kevin Whitman and Contributors | https://github.com/keverw/diskspace.js#readme                |
+| express                  | 4.16.3  | MIT                            | http://expressjs.com/                                        |
+| ftpd                     | 0.2.15  | MIT                            | https://github.com/sstur/nodeftpd#readme                     |
+| heapdump                 | 0.3.7   | ISC                            | https://github.com/bnoordhuis/node-heapdump                  |
+| iconv-lite               | 0.4.19  | MIT                            | https://github.com/ashtuchkin/iconv-lite                     |
+| js-sha256                | 0.3.2   | MIT                            | https://github.com/emn178/js-sha256                          |
+| ipaddr.js                | 1.2.0   | MIT                            | https://github.com/whitequark/ipaddr.js#readme               |
+| js2xmlparser             | 1.0.0   | Apache-2.0                     | http://www.kourlas.net                                       |
+| json2csv                 | 2.3.0   | MIT                            | https://github.com/zeMirco/json2csv                          |
+| method-override          | 3.0.0   | MIT                            | https://github.com/expressjs/method-override#readme          |
+| mkdirp                   | 0.5.1   | MIT                            | https://github.com/substack/node-mkdirp#readme               |
+| multer                   | 1.1.0   | MIT                            | https://github.com/expressjs/multer#readme                   |
+| mysql                    | 2.16.0  | MIT                            | https://github.com/mysqljs/mysql#readme                      |
+| node-expat               | 2.3.13  | MIT                            | http://github.com/node-xmpp/node-expat                       |
+| net-ping                 | 1.2.1   | MIT                            | https://github.com/stephenwvickers/node-net-ping#readme      |
+| oracledb                 | 2.3.0   | Apache-2.0                     | http://oracle.github.io/node-oracledb/                       |
+| ping                     | 0.1.10  | MIT                            | http://github.com/danielzzz/node-ping                        |
+| portscanner              | 2.1.1   | MIT                            | https://github.com/baalexander/node-portscanner              |
+| request                  | 2.88.0  | Apache-2.0                     | https://github.com/request/request#readme                    |
+| sax                      | 0.5.2   | BSD                            | https://github.com/isaacs/sax-js#readm                       |
+| serve-favicon            | 2.5.0   | MIT                            | https://github.com/expressjs/serve-favicon#readme            |
+| snappy                   | 6.1.1   | MIT                            | https://github.com/kesla/node-snappy                         |
+| socket.io                | 2.1.1   | MIT                            | https://github.com/socketio/socket.io#readme                 |
+| socket.io-client         | 2.1.1   | MIT                            | https://github.com/Automattic/socket.io-client#readme        |
+| ssh2-sftp-client         | 3.1.0   | MIT                            | https://github.com/jyu213/ssh2-sftp-client#readme            |
+| strong-cluster-tls-store | 1.0.3   | Artistic-2.0                   | https://github.com/strongloop/strong-cluster-tls-store#readm |
+| strong-store-cluster     | 1.0.1   | Artistic-2.0                   | https://github.com/strongloop/strong-store-cluster#readme    |
+| time                     | 0.11.4  | MIT                            | https://github.com/TooTallNate/node-time#readme              |
+| underscore               | 1.8.3   | MIT                            | http://underscorejs.org                                      |
+| uuid                     | 3.3.2   | MIT                            | https://github.com/kelektiv/node-uuid#readme                 |
+| xml2js                   | 0.2.6   | MIT                            | https://github.com/Leonidas-from-XIV/node-xml2js             |
+
