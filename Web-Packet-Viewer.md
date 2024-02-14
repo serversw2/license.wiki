@@ -6,7 +6,7 @@
 | compression                         | 1.7.4   | MIT License        | https://github.com/expressjs/compression              |
 | cookie-parser                       | 1.4.4   | MIT License        | https://github.com/expressjs/cookie-parser            |
 | cookie-signature                    | 1.1.0   | MIT License        | https://github.com/tj/node-cookie-signature           |
-| daemonize2                          | 0.4.2   | none               | https://www.npmjs.com/package/daemonize2              |
+| daemonize2                          | 0.4.2   | MIT License        | https://www.npmjs.com/package/daemonize2              |
 | express                             | 4.17.1  | MIT License        | https://expressjs.com/                                |
 | helmet                              | 3.21.2  | MIT License        | https://helmetjs.github.io/                           |
 | method-override                     | 3.0.0   | MIT License        | https://github.com/expressjs/method-override          |
