@@ -19,7 +19,7 @@
 | log4javascript          | 1.4.15  | Apache-2.0   | https://github.com/prantlf/log4javascript                                          |
 | ol                      | 6.5.0   | BSD-2-Clause | https://openlayers.org/                                                            |
 | papaparse               | 5.4.1   | MIT License  | https://www.papaparse.com/                                                         |
-| pinia                   | 2.0.11  | IT License   | https://github.com/vuejs/pinia                                                     |
+| pinia                   | 2.0.11  | MIT License   | https://github.com/vuejs/pinia                                                     |
 | proj4                   | 2.9.0   | MIT License  | http://proj4js.org/                                                                |
 | quasar                  | 2.11.10 | MIT License  | https://quasar.dev/                                                                |
 | swiper                  | 10.3.1  | MIT License  | https://swiperjs.com/                                                              |
