@@ -38,7 +38,6 @@
 | bootstrap-vue                       | 2.15.0  | MIT License        | https://bootstrap-vue.org/                            |
 | core-js                             | 2.6.11  | MIT License        | https://github.com/zloirock/core-js                   |
 | file-saver                          | 2.0.2   | MIT License        | https://github.com/eligrey/FileSaver.js               |
-| highcharts-vue                      | 1.3.5   | Highcharts license | https://github.com/highcharts/highcharts-vue          |
 | lodash-es                           | 4.17.15 | MIT License        | https://lodash.com/custom-builds                      |
 | papaparse                           | 5.2.0   | MIT License        | https://www.papaparse.com/                            |
 | qs                                  | 6.9.4   | BSD-3-Clause       | https://github.com/ljharb/qs                          |
