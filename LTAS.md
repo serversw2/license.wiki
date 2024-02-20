@@ -32,13 +32,13 @@
 | ibatis-sqlmap               | 2.3.4.726     | Apache            | https://mvnrepository.com/artifact/org.apache.ibatis/ibatis-sqlmap/2.3.4.726             |
 | jsr250-api                  | 1.0           | CDDL 1.0          | https://mvnrepository.com/artifact/javax.annotation/jsr250-api                           |
 | servlet-api                 | 2.5           | CDDL, GPL, GPL2.0 | https://mvnrepository.com/artifact/javax.servlet/servlet-api                             |
-| jstl                        | 1.2           | -                 | https://mvnrepository.com/artifact/jstl/jstl                                             |
+| jstl                        | 1.2           | Common Development and  Distribution License 1.0                 | https://mvnrepository.com/artifact/jstl/jstl                                             |
 | commons-dbcp                | 1.3           | Apache 2.0        | https://mvnrepository.com/artifact/commons-dbcp/commons-dbcp                             |
 | commons-logging             | 1.1.1         | Apache 2.0        | https://mvnrepository.com/artifact/commons-logging/commons-logging                       |
 | commons-beanutils           | 1.8.3         | Apache 2.0        | https://mvnrepository.com/artifact/commons-beanutils/commons-beanutils                   |
 | commons-lang                | 2.6           | Apache 2.0        | https://mvnrepository.com/artifact/commons-lang/commons-lang                             |
 | junit                       | 4.8.1         | EPL 1.0           | https://mvnrepository.com/artifact/junit/junit                                           |
-| standard                    | 1.1.2         | -                 | https://mvnrepository.com/artifact/taglibs/standard/1.1.2                                |
+| standard                    | 1.1.2         | Apache License 2.0 | https://mvnrepository.com/artifact/taglibs/standard/1.1.2                                |
 | cglib                       | 2.2           | Apache 2.0        | https://mvnrepository.com/artifact/cglib/cglib                                           |
 | slf4j-log4j12               | 1.5.11        | MIT               | https://mvnrepository.com/artifact/org.slf4j/slf4j-log4j12                               |
 | slf4j-api                   | 1.5.11        | MIT               | https://mvnrepository.com/artifact/org.slf4j/slf4j-api                                   |
