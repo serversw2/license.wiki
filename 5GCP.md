@@ -25,7 +25,7 @@
 | ---------------------- | ------- | ---------------------- | -------------------------------------------------------------------------------------------------------------- |
 | jquery                 | 2.1.4   | MIT license            | [https://github.com/jquery/jquery](https://github.com/jquery/jquery)                                           |
 | angular                | 1.4.9   | MIT license            | [https://github.com/angular/angular.js](https://github.com/angular/angular.js)                                 |
-| ace                    | 1.4.5   |                        | [https://github.com/ajaxorg/ace](https://github.com/ajaxorg/ace)                                               |
+| ace                    | 1.4.5   | BSD license            | [https://github.com/ajaxorg/ace](https://github.com/ajaxorg/ace)                                               |
 | xlsx                   | 0.14.1  | Apache-2.0 license     | [https://github.com/SheetJS/sheetjs](https://github.com/SheetJS/sheetjs)                                       |
 | sax                    | 1.2.4   | Apache-2.0 license     | [https://github.com/flaport/sax](https://github.com/flaport/sax)                                               |
 | papaparse              | 4.1.2   | MIT license            | [https://github.com/mholt/PapaParse](https://github.com/mholt/PapaParse)                                       |
@@ -33,7 +33,7 @@
 | sortable               | 0.19.0  | MIT license            | [https://github.com/SortableJS/Sortable](https://github.com/SortableJS/Sortable)                               |
 | seedrandom             | 2.3.10  | MIT license            | [https://github.com/davidbau/seedrandom](https://github.com/davidbau/seedrandom)                               |
 | ngDraggable            |         | MIT license            | [https://github.com/fatlinesofcode/ngDraggable](https://github.com/fatlinesofcode/ngDraggable)                 |
-| natural-compare-lite   | 1.4.0   |                        | [https://github.com/litejs/natural-compare-lite](https://github.com/litejs/natural-compare-lite)               |
+| natural-compare-lite   | 1.4.0   | MIT license            | [https://github.com/litejs/natural-compare-lite](https://github.com/litejs/natural-compare-lite)               |
 | jszip                  | 2.5.0   | MIT license            | [https://github.com/Stuk/jszip](https://github.com/Stuk/jszip)                                                 |
 | jsts                   | 1.6.0   | Eclipse Public License | [https://github.com/bjornharrtell/jsts](https://github.com/bjornharrtell/jsts)                                 |
 | jsPDF                  | 1.1.239 | MIT license            | [https://github.com/parallax/jsPDF](https://github.com/parallax/jsPDF)                                         |
@@ -65,6 +65,3 @@
 | vue-i18n               | 8.22.4  | MIT License            | [https://github.com/kazupon/vue-i18n](https://github.com/kazupon/vue-i18n)                                     |
 | vue-cookies            | 1.7.4   | MIT License            | [https://github.com/cmp-cc/vue-cookies](https://github.com/cmp-cc/vue-cookies)                                 |
 | vue-class-component    | 7.2.6   | MIT License            | [https://github.com/vuejs/vue-class-component](https://github.com/vuejs/vue-class-component)                   |
-
-
-[5GCP 오픈소스 리스트.xlsx](https://github.com/serversw2/license/files/14161596/5GCP.xlsx)
