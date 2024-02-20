@@ -55,7 +55,6 @@
 | bootstrap-vue                       | 2.0.4   | MIT                | https://bootstrap-vue.js.org                                  |
 | core-js                             | 3.23.3  | MIT                | https://github.com/zloirock/core-js                           |
 | d3                                  | 4.0.0   | BSD-3-Clause       | https://d3js.org                                              |
-| highcharts-vue                      | 1.3.5   | Highcharts license | https://github.com/highcharts/highcharts-vue#readme           |
 | ipaddr.js                           | 1.9.1   | MIT                | https://github.com/whitequark/ipaddr.js                       |
 | lodash-es                           | 4.17.21 | MIT                | https://lodash.com/custom-builds                              |
 | socket.io-client                    | 4.4.0   | MIT                | https://github.com/socketio/socket.io-client                  |
